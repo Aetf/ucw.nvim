@@ -19,7 +19,7 @@
 # one command and a fresh checkout — or a CI runner — has nothing to authorize.
 # Adding tasks, templates or tool options would make trust load-bearing again.
 [tools]
-stylua = "2.6.0"
+stylua = "2.7.0"
 lua-language-server = "3.19.2"
 ruff = "0.17.6"
 taplo = "0.10.0"
